@@ -20,3 +20,7 @@ Le site des fiches de révision de la chaîne Le Fil du Bac : https://fildubac.v
 - `public/` : le site.
 - `public/a/` : les fiches, les images, le style et le code.
 - `outils/` : ce qui fabrique les pages.
+
+## Mise en ligne
+
+Le dépôt est relié à Vercel : chaque envoi sur la branche `main` met le site à jour tout seul.
