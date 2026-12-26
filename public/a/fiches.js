@@ -41,7 +41,25 @@ window.FICHES=[
  sous:"Ils ont gagné la guerre ensemble. Deux ans plus tard, ils s'opposent. L'ONU, le dollar et les deux géants en 2 pages.",
  dedans:[["L'ONU, une maison à deux salles","L'Assemblée générale, le Conseil de sécurité, le veto."],["L'argent du monde nouveau","Bretton Woods, le FMI, la Banque mondiale, le franc CFA."],["Les deux géants","Le tableau États-Unis et URSS."],["La conclusion de la leçon","Pour bien finir ta copie."]],
  quiz:[["Quatorze pays disent oui, la France dit non. Que se passe-t-il ?","La décision est bloquée par le veto."],["Un pays veut construire un barrage : FMI ou Banque mondiale ?","La Banque mondiale."],["Quand la guerre froide commence-t-elle ?","En 1947."]],
- mots:"onu veto conseil de sécurité dollar bretton woods fmi banque mondiale franc cfa guerre froide rideau de fer truman marshall jdanov indépendance manchester nkrumah"}
+ mots:"onu veto conseil de sécurité dollar bretton woods fmi banque mondiale franc cfa guerre froide rideau de fer truman marshall jdanov indépendance manchester nkrumah"},
+{slug:"geo-systeme-monde",art:"monde",matiere:"Géographie",classe:"Terminale",ep:"Leçon 1, épisode 1",date:"2027-01-11T19:00Z",video:"",
+ titre:"Pourquoi le monde entier est-il relié ?",carte:"Le système-monde : trois facteurs, quatre flux et des exemples du Sénégal.",
+ sous:"Un bateau se coince en Égypte, et le monde entier attend. Le système-monde expliqué avec un pain, un téléphone et un bateau.",
+ dedans:[["Les mots de la leçon","Système-monde, interdépendance, mondialisation, flux."],["Trois facteurs à retenir","Trois lettres suffisent : T, C, D."],["Quatre flux dans une maison de Dakar","Les marchandises, l'argent, les personnes, les informations."],["Des chiffres vérifiés","Prêts à placer dans ta copie, avec leur année."]],
+ quiz:[["Vrai ou faux : le système-monde est né avec internet.","Faux. Les liens entre les continents ont plusieurs siècles."],["Ton frère t'envoie de l'argent d'Italie. Quel flux ?","L'argent. Il voyage grâce aux communications."],["Quelle part des marchandises du monde voyage par la mer ?","Plus de 80 %, en volume."]],
+ mots:"système-monde systeme monde mondialisation interdépendance flux conteneur suez omc firme transnationale libre-échange blé émigrés diaspora espace"},
+{slug:"francais-resume",art:"resume",matiere:"Français",classe:"Terminale",ep:"Leçon 1, épisode 1",date:"2027-01-12T19:00Z",video:"",
+ titre:"Comment prendre 10 points au résumé ?",carte:"La méthode LIRE, la feuille du correcteur et un résumé fait pas à pas.",
+ sous:"Au bac 2026, en séries L et S, le résumé valait 10 points. Voici la méthode, en quatre lettres.",
+ dedans:[["La méthode LIRE","Lire, trouver l'idée, repérer, écrire."],["La feuille du correcteur","Ce qui rapporte des points, ligne par ligne."],["Un vrai exemple","Un texte de 190 mots et son résumé de 50 mots."],["Les cinq pièges","Et l'astuce pour raccourcir une liste."]],
+ quiz:[["Dans un résumé, peux-tu donner ton avis ?","Non. Ton avis va dans la discussion."],["Que fais-tu des exemples du texte ?","Tu les barres, si l'idée est déjà comprise."],["L'auteur dit « je ». Qu'écris-tu ?","« Je » aussi. Jamais « l'auteur dit que »."]],
+ mots:"résumé résumer texte discussion contraction méthode méthodologie connecteurs thèse correcteur mots dissertation"},
+{slug:"anglais-word-formation",art:"mots",matiere:"Anglais",classe:"Terminale",ep:"Leçon 1, épisode 1",date:"2027-01-13T19:00Z",video:"",
+ titre:"Comment gagner 2 points en anglais ?",carte:"Word formation : trouver le bon mot, même sans dictionnaire.",
+ sous:"Un trou, un mot entre parenthèses, et 2 points à prendre. Apprends à trouver le bon mot de la famille.",
+ dedans:[["Les quatre métiers des mots","Noun, verb, adjective, adverb."],["La place du trou","Ce qu'il y a avant et après te donne la réponse."],["Les suffixes utiles","-tion, -ment, -ful, -less, -ly et les autres."],["Vingt familles de mots","À apprendre cinq par cinq."]],
+ quiz:[["We must … this problem. (solution)","solve : après must, il faut un verbe."],["Africa needs … progress. (technology)","technological : un adjectif, devant le nom progress."],["Many young people are … . They cannot find a job. (employed)","unemployed : le sens demande le contraire."]],
+ mots:"word formation vocabulaire vocabulary suffixes préfixes grammar grammaire noun verb adjective adverb english bac linguistic competence famille"}
 ];
 window.PORTES=[
 ["A","Charte de l'Atlantique","14 août 1941","Roosevelt et Churchill : chaque peuple peut choisir son gouvernement."],
